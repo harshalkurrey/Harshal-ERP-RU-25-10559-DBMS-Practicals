@@ -1,0 +1,103 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111C3A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(240 60) rotate(35) scale(460 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 220) rotate(-20) scale(420 220)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="dbGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#bg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#glow1)"/>
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#glow2)"/>
+
+  <!-- Subtle Grid Pattern -->
+  <g stroke="#334155" stroke-opacity="0.22" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="300"/>
+    <line x1="160" y1="0" x2="160" y2="300"/>
+    <line x1="240" y1="0" x2="240" y2="300"/>
+    <line x1="320" y1="0" x2="320" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="480" y1="0" x2="480" y2="300"/>
+    <line x1="560" y1="0" x2="560" y2="300"/>
+    <line x1="640" y1="0" x2="640" y2="300"/>
+    <line x1="720" y1="0" x2="720" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="880" y1="0" x2="880" y2="300"/>
+    <line x1="960" y1="0" x2="960" y2="300"/>
+    <line x1="1040" y1="0" x2="1040" y2="300"/>
+    <line x1="1120" y1="0" x2="1120" y2="300"/>
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+  </g>
+
+  <!-- Top Accent Line -->
+  <rect x="52" y="28" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Eyebrow Pill -->
+  <rect x="52" y="48" width="388" height="28" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="70" cy="62" r="4" fill="#34D399"/>
+  <text x="84" y="67" fill="#E2E8F0" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">3RD SEMESTER  •  DATABASE MANAGEMENT SYSTEMS</text>
+
+  <!-- Main Heading -->
+  <text x="52" y="132" fill="#F8FAFC" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">DBMS Practical Assignment</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="170" fill="#94A3B8" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">ER Modeling  •  Relational Algebra  •  SQL Programming  •  Normalization &amp; ACID  •  Triggers &amp; MongoDB</text>
+
+  <!-- Metadata Chips -->
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+    <rect x="52" y="210" width="154" height="36" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <text x="72" y="233" fill="#38BDF8">Student:</text>
+    <text x="134" y="233" fill="#F1F5F9">Harshal</text>
+
+    <rect x="220" y="210" width="204" height="36" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <text x="240" y="233" fill="#818CF8">Roll No:</text>
+    <text x="302" y="233" fill="#F1F5F9">RU-25-10559</text>
+
+    <rect x="438" y="210" width="244" height="36" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.2"/>
+    <text x="458" y="233" fill="#34D399">Stack:</text>
+    <text x="508" y="233" fill="#F1F5F9">MySQL 8.0 &amp; MongoDB</text>
+  </g>
+
+  <!-- Right Side Database Graphic -->
+  <g transform="translate(940, 44)">
+    <!-- Connecting Nodes -->
+    <line x1="25" y1="55" x2="90" y2="55" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="15" y1="120" x2="90" y2="120" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="35" y1="175" x2="90" y2="175" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <circle cx="25" cy="55" r="5" fill="#38BDF8"/>
+    <circle cx="15" cy="120" r="5" fill="#818CF8"/>
+    <circle cx="35" cy="175" r="5" fill="#34D399"/>
+
+    <!-- Stylized 3-tier Database Cylinder -->
+    <path d="M90 52 C90 34 210 34 210 52 L210 176 C210 194 90 194 90 176 Z" fill="url(#dbGrad)" stroke="#38BDF8" stroke-width="2"/>
+    <ellipse cx="150" cy="52" rx="60" ry="16" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M90 94 C90 112 210 112 210 94" stroke="#818CF8" stroke-width="1.8" fill="none"/>
+    <path d="M90 136 C90 154 210 154 210 136" stroke="#34D399" stroke-width="1.8" fill="none"/>
+
+    <!-- Status Dots on Cylinder Tiers -->
+    <circle cx="185" cy="80" r="3.5" fill="#38BDF8"/>
+    <circle cx="185" cy="122" r="3.5" fill="#818CF8"/>
+    <circle cx="185" cy="164" r="3.5" fill="#34D399"/>
+  </g>
+</svg>

@@ -1,114 +1,237 @@
-# Database Management System (DBMS) – 3rd Semester Practical Assignment
+<div align="center">
 
-A complete, structured collection of all five practical assignments for the **Database Management System (DBMS)** course (3rd Semester), covering conceptual ER modeling, relational algebra, SQL programming, database normalization & ACID transactions, stored procedures, triggers, user security, backup/recovery, and MongoDB NoSQL aggregation.
+<img src="./assets/banner.svg" alt="DBMS Practical Assignment Banner" width="100%" />
 
----
+<br />
 
-## Student Information
+[![Student](https://img.shields.io/badge/Student-Harshal-0EA5E9?style=for-the-badge&logo=bookstack&logoColor=white)](#-student-profile)
+[![Roll Number](https://img.shields.io/badge/Roll_No-RU--25--10559-6366F1?style=for-the-badge)](#-student-profile)
+[![Semester](https://img.shields.io/badge/Semester-3rd_Semester-10B981?style=for-the-badge)](#-project-overview)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0_InnoDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#-tech-stack)
+[![MongoDB](https://img.shields.io/badge/MongoDB-mongosh-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](#-tech-stack)
 
-| Field | Details |
-|---|---|
-| **Student Name** | Harshal |
-| **Roll Number** | `RU-25-10559` |
-| **Subject** | Database Management System (DBMS) |
-| **Semester** | 3rd Semester |
-| **Repository** | [`Harshal-ERP-RU-25-10559-DBMS-Practicals`](https://github.com/harshalkurrey/Harshal-ERP-RU-25-10559-DBMS-Practicals) (Public) |
+<p>
+  <a href="#-project-overview">Overview</a> •
+  <a href="#-curriculum-roadmap">Roadmap</a> •
+  <a href="#-practicals-showcase">Practicals</a> •
+  <a href="#-repository-structure">Structure</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-submission-status">Status</a>
+</p>
 
----
-
-## Project Overview
-
-This repository contains end-to-end designs, Entity-Relationship (ER) diagrams, relational schemas, normalization proofs, Relational Algebra expressions, executable **MySQL 8.0** and **MongoDB (`mongosh`)** scripts, academic documentation, and execution outputs for all five curriculum units.
-
----
-
-## Technologies Used
-
-- **Relational DBMS:** MySQL 8.0 (`InnoDB` storage engine)
-- **NoSQL DBMS:** MongoDB (`mongosh` shell)
-- **Modeling & Documentation:** Chen ER Notation, Relational Algebra, Normalization (1NF–BCNF), Markdown
+</div>
 
 ---
 
-## Repository Folder Structure
+## 📋 Project Overview
 
-```text
-RU-25-10559/
-│
-├── README.md
-├── .gitignore
-│
-├── Unit-1/
-│   ├── Unit-1.sql
-│   ├── ER_Diagram.png
-│   ├── Documentation.md
-│   └── Output_Screenshot.png      *(pending execution)*
-│
-├── Unit-2/
-│   ├── Unit-2.sql
-│   ├── ER_Diagram.png
-│   ├── Relational_Algebra.md
-│   ├── Relational_Algebra.txt
-│   ├── Documentation.md
-│   └── Output_Screenshot.png      *(pending execution)*
-│
-├── Unit-3/
-│   ├── Unit-3.sql
-│   ├── Documentation.md
-│   └── Output_Screenshot.png      *(pending execution)*
-│
-├── Unit-4/
-│   ├── Unit-4.sql
-│   ├── Normalization.md
-│   ├── Normalization.txt
-│   ├── Documentation.md
-│   └── Output_Screenshot.png      *(pending execution)*
-│
-└── Unit-5/
-    ├── Unit-5_MySQL.sql
-    ├── Unit-5_MongoDB.js
-    ├── Documentation.md
-    └── Output_Screenshot.png      *(pending execution)*
+A structured, end-to-end **Database Management System (DBMS)** practical repository for the **3rd Semester** curriculum. Every unit pairs **conceptual database theory** (ER diagrams, Relational Algebra, Functional Dependencies, 1NF–BCNF normalization, ACID guarantees) with **production-clean SQL (`MySQL 8.0`) and NoSQL (`MongoDB`) implementations**.
+
+> [!NOTE]
+> **Academic Submission Details**  
+> This repository implements all **5 practical assignments** in full—including Chen-notation ER diagrams, step-by-step normalization proofs, stored procedures, triggers, DCL/TCL security demonstrations, and MongoDB aggregation pipelines.
+
+---
+
+## 👤 Student Profile
+
+| Attribute | Details |
+| :--- | :--- |
+| **Student Name** | **Harshal** |
+| **Roll / ERP Number** | `RU-25-10559` |
+| **Course & Semester** | Database Management System (DBMS) — **3rd Semester** |
+| **GitHub Repository** | [`Harshal-ERP-RU-25-10559-DBMS-Practicals`](https://github.com/harshalkurrey/Harshal-ERP-RU-25-10559-DBMS-Practicals) *(Public)* |
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Role in Repository |
+| :--- | :--- | :--- |
+| **Relational DBMS** | **MySQL 8.0 (`InnoDB`)** | DDL, DML, Constraints, Views, Indexes, Joins, Transactions, Stored Procedures, Triggers, DCL |
+| **NoSQL DBMS** | **MongoDB (`mongosh`)** | Document collections, CRUD operations, `$lookup` & `$group` aggregation pipelines |
+| **Conceptual Modeling** | **Chen ER Notation** | Entities, attributes, primary/foreign keys, associative entities, and cardinality ratios |
+| **Formal Foundations** | **Relational Algebra & Normalization** | $\sigma$, $\pi$, $\bowtie$ expressions and formal UNF → 1NF → 2NF → 3NF → BCNF decomposition |
+| **Documentation** | **GitHub Flavored Markdown** | Unit-wise guides, schema tables, sample queries, and execution instructions |
+
+---
+
+## 🗺️ Curriculum Roadmap
+
+```mermaid
+flowchart LR
+    U1["Unit 1<br/>College DB<br/>(ER Model & 3-Schema)"] --> U2["Unit 2<br/>Library DB<br/>(Keys & Rel. Algebra)"]
+    U2 --> U3["Unit 3<br/>Result System<br/>(SQL, Views, DCL/TCL)"]
+    U3 --> U4["Unit 4<br/>Online Shopping<br/>(BCNF & ACID Txns)"]
+    U4 --> U5["Unit 5<br/>Hospital System<br/>(Triggers & MongoDB)"]
 ```
 
 ---
 
-## Practical Descriptions & Quick Links
+## 📚 Practicals Showcase
 
-### [Unit 1 – Introduction to DBMS](./Unit-1/)
-- **Practical:** Design and Implementation of a College Database Using ER Model (`college_db`).
-- **Highlights:** Identifies `DEPARTMENT`, `FACULTY`, `COURSE`, `STUDENT`, and associative `ENROLLMENT` entities; defines PK/FK constraints; includes Chen ER diagram and Three-Schema Architecture explanation.
-- **Files:** [`Unit-1.sql`](./Unit-1/Unit-1.sql) · [`ER_Diagram.png`](./Unit-1/ER_Diagram.png) · [`Documentation.md`](./Unit-1/Documentation.md)
+<table>
+  <thead>
+    <tr>
+      <th width="110">Unit</th>
+      <th width="230">Domain &amp; Database</th>
+      <th>Key Concepts Implemented</th>
+      <th width="230">Quick Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong><a href="./Unit-1/">Unit 1</a></strong></td>
+      <td><strong>College Management</strong><br/><code>college_db</code></td>
+      <td>
+        • 5 entities: <code>DEPARTMENT</code>, <code>FACULTY</code>, <code>COURSE</code>, <code>STUDENT</code>, <code>ENROLLMENT</code><br/>
+        • Chen ER diagram &amp; ER-to-Relational mapping<br/>
+        • Primary/Foreign Key constraints &amp; Three-Schema Architecture
+      </td>
+      <td>
+        📄 <a href="./Unit-1/Unit-1.sql">Unit-1.sql</a><br/>
+        🖼️ <a href="./Unit-1/ER_Diagram.png">ER_Diagram.png</a><br/>
+        📘 <a href="./Unit-1/Documentation.md">Documentation.md</a>
+      </td>
+    </tr>
+    <tr>
+      <td><strong><a href="./Unit-2/">Unit 2</a></strong></td>
+      <td><strong>Library Management</strong><br/><code>library_db</code></td>
+      <td>
+        • <code>STUDENT</code>, <code>BOOK</code>, and <code>ISSUE</code> relations<br/>
+        • Primary, Candidate &amp; Foreign Key analysis<br/>
+        • Selection (σ), Projection (π), Join (⋈) expressions &amp; SQL equivalents
+      </td>
+      <td>
+        📄 <a href="./Unit-2/Unit-2.sql">Unit-2.sql</a><br/>
+        🖼️ <a href="./Unit-2/ER_Diagram.png">ER_Diagram.png</a><br/>
+        ∑ <a href="./Unit-2/Relational_Algebra.md">Relational_Algebra.md</a><br/>
+        📘 <a href="./Unit-2/Documentation.md">Documentation.md</a>
+      </td>
+    </tr>
+    <tr>
+      <td><strong><a href="./Unit-3/">Unit 3</a></strong></td>
+      <td><strong>Student Results</strong><br/><code>result_management_db</code></td>
+      <td>
+        • 10+ student records across <code>STUDENT</code>, <code>SUBJECT</code>, <code>RESULT</code><br/>
+        • <code>PK</code>, <code>FK</code>, <code>UNIQUE</code>, <code>NOT NULL</code>, Aggregates, <code>GROUP BY</code>/<code>HAVING</code><br/>
+        • <code>VIEW</code>, <code>INDEX</code>, <code>JOIN</code>, Subqueries, DCL (<code>GRANT</code>/<code>REVOKE</code>) &amp; TCL
+      </td>
+      <td>
+        📄 <a href="./Unit-3/Unit-3.sql">Unit-3.sql</a><br/>
+        📘 <a href="./Unit-3/Documentation.md">Documentation.md</a>
+      </td>
+    </tr>
+    <tr>
+      <td><strong><a href="./Unit-4/">Unit 4</a></strong></td>
+      <td><strong>Online Shopping</strong><br/><code>online_shopping_db</code></td>
+      <td>
+        • Full decomposition: UNF → 1NF → 2NF → 3NF → BCNF check<br/>
+        • <code>START TRANSACTION</code>, <code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code><br/>
+        • Purchase &amp; stock update workflow mapped to ACID properties
+      </td>
+      <td>
+        📄 <a href="./Unit-4/Unit-4.sql">Unit-4.sql</a><br/>
+        📐 <a href="./Unit-4/Normalization.md">Normalization.md</a><br/>
+        📘 <a href="./Unit-4/Documentation.md">Documentation.md</a>
+      </td>
+    </tr>
+    <tr>
+      <td><strong><a href="./Unit-5/">Unit 5</a></strong></td>
+      <td><strong>Hospital Management</strong><br/><code>hospital_db</code> &amp; <code>HospitalDB</code></td>
+      <td>
+        • <strong>MySQL:</strong> Stored procedures, <code>AFTER INSERT</code> audit trigger, users, <code>GRANT</code>/<code>REVOKE</code>, <code>mysqldump</code> backup<br/>
+        • <strong>MongoDB:</strong> <code>patients</code>, <code>doctors</code>, <code>appointments</code> CRUD &amp; aggregation
+      </td>
+      <td>
+        🐬 <a href="./Unit-5/Unit-5_MySQL.sql">Unit-5_MySQL.sql</a><br/>
+        🍃 <a href="./Unit-5/Unit-5_MongoDB.js">Unit-5_MongoDB.js</a><br/>
+        📘 <a href="./Unit-5/Documentation.md">Documentation.md</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-### [Unit 2 – ER Model and Relational Model](./Unit-2/)
-- **Practical:** Library Management System (`library_db`).
-- **Highlights:** Implements `STUDENT`, `BOOK`, and `ISSUE` tables; identifies Primary, Candidate, and Foreign Keys; provides ER-to-Relational mapping and Relational Algebra expressions using $\sigma$, $\pi$, and $\bowtie$.
-- **Files:** [`Unit-2.sql`](./Unit-2/Unit-2.sql) · [`ER_Diagram.png`](./Unit-2/ER_Diagram.png) · [`Relational_Algebra.md`](./Unit-2/Relational_Algebra.md) · [`Documentation.md`](./Unit-2/Documentation.md)
+### 🖼️ Interactive Diagram & Proof Previews
 
-### [Unit 3 – SQL Programming](./Unit-3/)
-- **Practical:** Student Result Management System (`result_management_db`).
-- **Highlights:** Implements `STUDENT`, `SUBJECT`, and `RESULT` with 10+ student records; demonstrates DDL, DML (`SELECT`, `UPDATE`, `DELETE`), PK/FK/`UNIQUE`/`NOT NULL` constraints, aggregates (`SUM`, `AVG`, `MAX`, `MIN`, `COUNT`), `GROUP BY`/`HAVING`/`ORDER BY`, `VIEW`, `INDEX`, `JOIN` & nested queries, plus DCL (`GRANT`/`REVOKE`) and TCL (`SAVEPOINT`/`ROLLBACK`/`COMMIT`).
-- **Files:** [`Unit-3.sql`](./Unit-3/Unit-3.sql) · [`Documentation.md`](./Unit-3/Documentation.md)
+<details>
+<summary><strong>Preview Unit 1 ER Diagram — College Management System</strong> (click to expand)</summary>
+<br/>
+<p align="center">
+  <img src="./Unit-1/ER_Diagram.png" alt="Unit 1 College Management ER Diagram" width="92%" />
+</p>
+</details>
 
-### [Unit 4 – Normalization and Transactions](./Unit-4/)
-- **Practical:** Online Shopping System (`online_shopping_db`).
-- **Highlights:** Step-by-step normalization from UNF → 1NF → 2NF → 3NF → BCNF verification; implements `CUSTOMERS`, `PRODUCTS`, `ORDERS`, and `ORDER_ITEMS`; demonstrates `START TRANSACTION`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`, product purchase + stock update transactions, and ACID property analysis.
-- **Files:** [`Unit-4.sql`](./Unit-4/Unit-4.sql) · [`Normalization.md`](./Unit-4/Normalization.md) · [`Documentation.md`](./Unit-4/Documentation.md)
+<details>
+<summary><strong>Preview Unit 2 ER Diagram — Library Management System</strong> (click to expand)</summary>
+<br/>
+<p align="center">
+  <img src="./Unit-2/ER_Diagram.png" alt="Unit 2 Library Management ER Diagram" width="92%" />
+</p>
+</details>
 
-### [Unit 5 – Database Programming, Security and Modern Database Applications](./Unit-5/)
-- **Practical:** Hospital Management System using MySQL (`hospital_db`) and MongoDB (`HospitalDB`).
-- **Highlights:**
-  - **Part A (MySQL):** `PATIENT`, `DOCTOR`, `APPOINTMENT`, and `APPOINTMENT_AUDIT_LOG`; stored procedures (`sp_InsertPatient`, `sp_DisplayAppointments`); `AFTER INSERT` audit trigger; user management (`GRANT`/`REVOKE`); `mysqldump` backup and recovery.
-  - **Part B (MongoDB):** `patients`, `doctors`, and `appointments` collections with `insertMany()`, `find()`, `updateOne()`, `deleteOne()`, `$lookup`/`$group` aggregation pipelines, and NoSQL vs. RDBMS comparison.
-- **Files:** [`Unit-5_MySQL.sql`](./Unit-5/Unit-5_MySQL.sql) · [`Unit-5_MongoDB.js`](./Unit-5/Unit-5_MongoDB.js) · [`Documentation.md`](./Unit-5/Documentation.md)
+<details>
+<summary><strong>Quick Summary — Unit 4 Normalization Pipeline (UNF → BCNF)</strong> (click to expand)</summary>
+
+1. **UNF:** `Order_ID, Customer_ID, Customer_Name, Customer_Address, Product_ID, Product_Name, Quantity, Price`
+2. **1NF:** `ORDER_1NF (Order_ID [PK], Product_ID [PK], Customer_ID, Customer_Name, Customer_Address, Product_Name, Quantity, Price)`
+3. **2NF:** Removes partial dependencies into `ORDERS_2NF`, `PRODUCTS_2NF`, and `ORDER_ITEMS_2NF`
+4. **3NF & BCNF:** Removes transitive dependency `Order_ID → Customer_ID → Customer_Name, Customer_Address` into `CUSTOMERS`, `PRODUCTS`, `ORDERS`, and `ORDER_ITEMS` (every determinant is a superkey → already in **BCNF**).
+
+</details>
 
 ---
 
-## Execution Instructions
+## 📁 Repository Structure
 
-### Running MySQL Scripts (Units 1 – 5)
+```text
+Harshal-ERP-RU-25-10559-DBMS-Practicals/
+│
+├── README.md
+├── .gitignore
+├── assets/
+│   └── banner.svg
+│
+├── Unit-1/
+│   ├── Unit-1.sql                  # College DB schema, sample data & verification queries
+│   ├── ER_Diagram.png              # Chen ER diagram + converted relational schema
+│   ├── Documentation.md            # Entities, keys, mapping & Three-Schema Architecture
+│   └── Output_Screenshot.png       # (Pending local execution)
+│
+├── Unit-2/
+│   ├── Unit-2.sql                  # Library DB schema, integrity constraints & RA queries
+│   ├── ER_Diagram.png              # Library Chen ER diagram & N:1 FK mapping
+│   ├── Relational_Algebra.md       # Formal sigma, pi & natural join expressions
+│   ├── Relational_Algebra.txt      # Plain-text companion file
+│   ├── Documentation.md            # Key analysis (PK, CK, FK) & RA operations guide
+│   └── Output_Screenshot.png       # (Pending local execution)
+│
+├── Unit-3/
+│   ├── Unit-3.sql                  # Student Results SQL, VIEW, INDEX, DCL & TCL
+│   ├── Documentation.md            # Task-by-task summary & DCL/TCL notes
+│   └── Output_Screenshot.png       # (Pending local execution)
+│
+├── Unit-4/
+│   ├── Unit-4.sql                  # BCNF schema, SAVEPOINT/ROLLBACK & purchase txn
+│   ├── Normalization.md            # Step-by-step UNF -> 1NF -> 2NF -> 3NF -> BCNF
+│   ├── Normalization.txt           # Plain-text companion file
+│   ├── Documentation.md            # Normalization summary & ACID analysis
+│   └── Output_Screenshot.png       # (Pending local execution)
+│
+└── Unit-5/
+    ├── Unit-5_MySQL.sql            # Stored procedures, audit trigger, GRANT/REVOKE
+    ├── Unit-5_MongoDB.js           # HospitalDB collections, CRUD & $lookup aggregation
+    ├── Documentation.md            # Backup/recovery & NoSQL vs. RDBMS comparison
+    └── Output_Screenshot.png       # (Pending local execution)
+```
 
-Execute each SQL script sequentially in **MySQL 8.0+** from the repository root:
+---
+
+## ⚡ Quick Start
+
+### 1. Execute MySQL Scripts (Units 1 – 5)
+
+Run each script sequentially in **MySQL 8.0+** from the repository root (`--table` prints formatted ASCII output tables):
 
 ```bash
 mysql -u root -p --table < Unit-1/Unit-1.sql
@@ -118,17 +241,47 @@ mysql -u root -p --table < Unit-4/Unit-4.sql
 mysql -u root -p --table < Unit-5/Unit-5_MySQL.sql
 ```
 
-Sample backup & recovery for Unit 5:
+<details>
+<summary><strong>Unit 5 Backup &amp; Recovery Commands (<code>mysqldump</code>)</strong></summary>
 
 ```bash
+# Take full logical backup including stored procedures and triggers
 mysqldump -u root -p --routines --triggers hospital_db > Unit-5/hospital_db_backup.sql
+
+# Restore into hospital_db
+mysql -u root -p -e "CREATE DATABASE IF NOT EXISTS hospital_db;"
 mysql -u root -p hospital_db < Unit-5/hospital_db_backup.sql
 ```
 
-### Running MongoDB Script (Unit 5)
+</details>
 
-Ensure `mongod` is running locally (default `mongodb://127.0.0.1:27017`) and execute using `mongosh`:
+### 2. Execute MongoDB Script (Unit 5)
+
+Ensure `mongod` is running locally (default `mongodb://127.0.0.1:27017`) and execute via **`mongosh`**:
 
 ```bash
 mongosh --file Unit-5/Unit-5_MongoDB.js
 ```
+
+---
+
+## 📊 Submission Status
+
+> [!IMPORTANT]
+> **Current Verification Checklist**  
+> All SQL scripts, MongoDB script, ER diagrams, normalization proofs, relational algebra expressions, and documentation files are **complete and pushed**. Live database execution screenshots (`Output_Screenshot.png`) are queued for the next commit once MySQL authentication and MongoDB are configured.
+
+| Deliverable | Unit 1 | Unit 2 | Unit 3 | Unit 4 | Unit 5 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **SQL / MongoDB Scripts** | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **ER Diagram / Theory Docs** | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Unit Documentation (`Documentation.md`)** | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Execution Screenshot (`Output_Screenshot.png`)** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+
+---
+
+<div align="center">
+
+<sub>Prepared by <strong>Harshal</strong> (<code>RU-25-10559</code>) • 3rd Semester DBMS Practical Assignment • <a href="#-project-overview">Back to top ↑</a></sub>
+
+</div>
