@@ -1,0 +1,46 @@
+UNIT 4 - NORMALIZATION STEPS (UNF -> 1NF -> 2NF -> 3NF -> BCNF)
+Practical 4: Online Shopping System
+Student Name: Harshal | Roll Number: RU-25-10559
+================================================================================
+
+UNNORMALIZED ATTRIBUTES:
+  Order_ID, Customer_ID, Customer_Name, Customer_Address,
+  Product_ID, Product_Name, Quantity, Price
+
+--------------------------------------------------------------------------------
+1. FUNCTIONAL DEPENDENCIES (FDs):
+   FD1: Order_ID -> Customer_ID, Customer_Name, Customer_Address
+   FD2: Customer_ID -> Customer_Name, Customer_Address
+   FD3: Product_ID -> Product_Name, Price
+   FD4: (Order_ID, Product_ID) -> Quantity
+   Candidate Key of flattened 1NF relation: (Order_ID, Product_ID)
+
+--------------------------------------------------------------------------------
+2. FIRST NORMAL FORM (1NF):
+   Remove repeating groups; all attributes atomic; define composite PK.
+   ORDER_1NF (Order_ID [PK], Product_ID [PK], Customer_ID, Customer_Name,
+              Customer_Address, Product_Name, Quantity, Price)
+
+--------------------------------------------------------------------------------
+3. SECOND NORMAL FORM (2NF):
+   Eliminate partial dependencies on subsets of (Order_ID, Product_ID):
+   - ORDERS_2NF (Order_ID [PK], Customer_ID, Customer_Name, Customer_Address)
+   - PRODUCTS_2NF (Product_ID [PK], Product_Name, Price)
+   - ORDER_ITEMS_2NF (Order_ID [PK, FK], Product_ID [PK, FK], Quantity)
+
+--------------------------------------------------------------------------------
+4. THIRD NORMAL FORM (3NF):
+   Eliminate transitive dependency Order_ID -> Customer_ID -> (Customer_Name, Customer_Address):
+   - CUSTOMERS (Customer_ID [PK], Customer_Name, Customer_Address)
+   - PRODUCTS  (Product_ID [PK], Product_Name, Price, Stock_Quantity)
+   - ORDERS    (Order_ID [PK], Customer_ID [FK], Order_Date)
+   - ORDER_ITEMS (Order_ID [PK, FK], Product_ID [PK, FK], Quantity)
+
+--------------------------------------------------------------------------------
+5. BOYCE-CODD NORMAL FORM (BCNF) CHECK:
+   Rule: For every non-trivial FD X -> Y, X must be a superkey.
+   - CUSTOMERS:   {Customer_ID} is PK (superkey)          -> BCNF
+   - PRODUCTS:    {Product_ID} is PK (superkey)           -> BCNF
+   - ORDERS:      {Order_ID} is PK (superkey)             -> BCNF
+   - ORDER_ITEMS: {Order_ID, Product_ID} is PK (superkey) -> BCNF
+   Result: Schema is already in BCNF; NO further decomposition is required.

@@ -1,0 +1,56 @@
+UNIT 2 - RELATIONAL ALGEBRA EXPRESSIONS
+Practical 2: Library Management System
+Student Name: Harshal | Roll Number: RU-25-10559
+================================================================================
+
+RELATIONAL SCHEMA:
+  STUDENT (Student_ID, Student_Name, Department)
+  BOOK    (Book_ID, Book_Name, Author, Price)
+  ISSUE   (Issue_ID, Student_ID, Book_ID, Issue_Date)
+
+--------------------------------------------------------------------------------
+1. Display all students:
+   RA Expression:
+     STUDENT
+     or
+     PI[Student_ID, Student_Name, Department](STUDENT)
+
+2. Find students who have issued books:
+   RA Expression:
+     PI[Student_ID, Student_Name, Department](STUDENT |><| ISSUE)
+     (Equivalent Equijoin:
+      PI[STUDENT.Student_ID, Student_Name, Department](
+          STUDENT |><|[STUDENT.Student_ID = ISSUE.Student_ID] ISSUE))
+
+3. Display books costing more than Rs. 500:
+   RA Expression:
+     SIGMA[Price > 500](BOOK)
+
+4. Find students who have issued a particular book
+   (e.g., Book_Name = 'Database System Concepts', Book_ID = 201):
+   RA Expression (by Book_Name):
+     PI[Student_ID, Student_Name, Department](
+         STUDENT |><| ISSUE |><| SIGMA[Book_Name = 'Database System Concepts'](BOOK)
+     )
+   RA Expression (by Book_ID):
+     PI[Student_ID, Student_Name, Department](
+         STUDENT |><| SIGMA[Book_ID = 201](ISSUE)
+     )
+
+--------------------------------------------------------------------------------
+RELATIONAL ALGEBRA OPERATIONS EXPLAINED:
+
+1. Selection (SIGMA):
+   - Filters rows (tuples) from a relation based on a condition.
+   - Syntax: SIGMA[predicate](Relation)
+   - Example: SIGMA[Price > 500](BOOK) returns books priced above Rs. 500.
+
+2. Projection (PI):
+   - Selects specific columns (attributes) and removes duplicate tuples.
+   - Syntax: PI[attr1, attr2, ...](Relation)
+   - Example: PI[Department](STUDENT) returns the distinct departments.
+
+3. Join (|><|):
+   - Combines related tuples from two relations using matching key attributes.
+   - Syntax: R |><| S (Natural Join) or R |><|[condition] S (Theta/Equijoin)
+   - Example: STUDENT |><| ISSUE pairs each student with their book issues on Student_ID.
