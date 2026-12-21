@@ -1,21 +1,34 @@
-# Unit 2 – ER Model and Relational Model
+<div align="center">
 
-## Practical 2: Database Design Using ER-to-Relational Mapping and Relational Algebra (Library Management System)
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <a href="../Unit-1/Documentation.md">Unit 01</a> &nbsp;&bull;&nbsp;
+  <strong>Unit 02</strong> &nbsp;&bull;&nbsp;
+  <a href="../Unit-3/Documentation.md">Unit 03</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-4/Documentation.md">Unit 04</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-5/Documentation.md">Unit 05</a>
+</p>
 
-**Student Name:** Harshal  
-**Roll Number:** RU-25-10559  
-**Subject:** Database Management System (DBMS) – 3rd Semester  
-**Tool Used:** MySQL 8.0  
+<img src="../assets/unit-2.svg" alt="Unit 02 - ER Model and Relational Model" width="100%" />
+
+<p>
+  <a href="./Unit-2.sql"><code>SQL</code> Unit-2.sql</a> &nbsp;&bull;&nbsp;
+  <a href="./ER_Diagram.png"><code>IMG</code> ER_Diagram.png</a> &nbsp;&bull;&nbsp;
+  <a href="./Relational_Algebra.md"><code>ALG</code> Relational_Algebra.md</a> &nbsp;&bull;&nbsp;
+  <strong>Student:</strong> Harshal (<code>RU-25-10559</code>)
+</p>
+
+</div>
 
 ---
 
-## 1. Objective
+## 01 · Objective
 
 Model a **Library Management System** (`library_db`) using an Entity-Relationship diagram, identify Primary, Candidate, and Foreign Keys, convert the ER model into relational tables with integrity constraints in MySQL, and write/explain **Relational Algebra** queries using Selection ($\sigma$), Projection ($\pi$), and Join ($\bowtie$).
 
 ---
 
-## 2. Identification of Keys (Primary, Candidate, and Foreign Keys)
+## 02 · Identification of Keys (Primary, Candidate, and Foreign Keys)
 
 Given relations:
 - `STUDENT (Student_ID, Student_Name, Department)`
@@ -28,11 +41,12 @@ Given relations:
 | **BOOK** | `{Book_ID}`, `{Book_ID, Book_Name}`, `{Book_ID, Author, Price}` | `{Book_ID}` | `Book_ID` | None |
 | **ISSUE** | `{Issue_ID}`, `{Student_ID, Book_ID, Issue_Date}`, `{Issue_ID, Student_ID, Book_ID, Issue_Date}` | `{Issue_ID}`, `{Student_ID, Book_ID, Issue_Date}`* | `Issue_ID` | `Student_ID` → `STUDENT(Student_ID)`, `Book_ID` → `BOOK(Book_ID)` |
 
-*\*Note:* Assuming a student cannot issue the exact same book twice on the same date, `{Student_ID, Book_ID, Issue_Date}` acts as an **Alternate Candidate Key** (enforced via `UNIQUE (Student_ID, Book_ID, Issue_Date)` in [`Unit-2.sql`](./Unit-2.sql)), while `{Issue_ID}` is chosen as the surrogate **Primary Key**. Meanwhile, `Student_Name` and `Book_Name` are not candidate keys because multiple students can share a name and a library can hold multiple copies/editions with the same title.
+> [!NOTE]
+> **Candidate vs. Primary Key:** Assuming a student cannot issue the exact same book twice on the same date, `{Student_ID, Book_ID, Issue_Date}` acts as an **Alternate Candidate Key** (enforced via `UNIQUE (Student_ID, Book_ID, Issue_Date)` in [`Unit-2.sql`](./Unit-2.sql)), while `{Issue_ID}` is chosen as the surrogate **Primary Key**. Meanwhile, `Student_Name` and `Book_Name` are not candidate keys because multiple students can share a name and a library can hold multiple copies or editions with the same title.
 
 ---
 
-## 3. ER Diagram
+## 03 · ER Diagram
 
 ![Library Management System ER Diagram](./ER_Diagram.png)
 
@@ -41,7 +55,7 @@ Given relations:
 
 ---
 
-## 4. ER-to-Relational Mapping
+## 04 · ER-to-Relational Mapping
 
 1. **Map Strong Entities:**
    - `STUDENT` → Table `STUDENT (Student_ID [PK], Student_Name, Department)`
@@ -52,7 +66,7 @@ Given relations:
 
 ---
 
-## 5. SQL Implementation & Integrity Constraints
+## 05 · SQL Implementation & Integrity Constraints
 
 Implemented in [`Unit-2.sql`](./Unit-2.sql):
 - **Entity Integrity:** `PRIMARY KEY` on `Student_ID`, `Book_ID`, and `Issue_ID` (`NOT NULL` + unique).
@@ -62,7 +76,7 @@ Implemented in [`Unit-2.sql`](./Unit-2.sql):
 
 ---
 
-## 6. Relational Algebra Expressions & Explanations
+## 06 · Relational Algebra Expressions & Explanations
 
 Full formal expressions and detailed explanations of Selection ($\sigma$), Projection ($\pi$), and Join ($\bowtie$) are documented in [`Relational_Algebra.md`](./Relational_Algebra.md) (and plain-text [`Relational_Algebra.txt`](./Relational_Algebra.txt)).
 
@@ -75,6 +89,15 @@ Full formal expressions and detailed explanations of Selection ($\sigma$), Proje
 
 ---
 
-## 7. Execution Output Screenshot
+## 07 · Execution Output Screenshot
 
-> *Pending MySQL 8.0 execution:* Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+<p><img src="../assets/status-pending.svg" alt="Pending" /></p>
+
+> [!IMPORTANT]
+> **Pending MySQL 8.0 Execution:** Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+
+---
+
+<div align="center">
+  <a href="../Unit-1/Documentation.md">&larr; Previous: Unit 01</a> &nbsp;&bull;&nbsp; <a href="../README.md">Repository Home</a> &nbsp;&bull;&nbsp; <a href="../Unit-3/Documentation.md">Next: Unit 03 &rarr;</a>
+</div>

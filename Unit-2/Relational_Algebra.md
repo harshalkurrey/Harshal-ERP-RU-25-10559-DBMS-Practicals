@@ -1,11 +1,20 @@
-# Unit 2 – Relational Algebra Expressions
+<div align="center">
 
-**Practical 2:** Library Management System  
-**Student Name:** Harshal | **Roll Number:** RU-25-10559  
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <a href="./Documentation.md">Unit 02 Docs</a> &nbsp;&bull;&nbsp;
+  <strong>Relational Algebra</strong> &nbsp;&bull;&nbsp;
+  <a href="./Unit-2.sql"><code>SQL</code> Unit-2.sql</a> &nbsp;&bull;&nbsp;
+  <a href="./Relational_Algebra.txt"><code>TXT</code> Relational_Algebra.txt</a>
+</p>
+
+<img src="../assets/unit-2.svg" alt="Unit 02 - Relational Algebra" width="100%" />
+
+</div>
 
 ---
 
-## Relational Schema
+## 01 · Relational Schema
 
 - **STUDENT** (`Student_ID`, `Student_Name`, `Department`)
 - **BOOK** (`Book_ID`, `Book_Name`, `Author`, `Price`)
@@ -13,7 +22,7 @@
 
 ---
 
-## Required Relational Algebra Queries
+## 02 · Required Relational Algebra Queries
 
 ### 1. Display all students
 
@@ -65,7 +74,7 @@ Suppose the target book is **`'Database System Concepts'`** (`Book_ID = 201`):
 
 ---
 
-## Core Relational Algebra Operations Explained with Examples
+## 03 · Core Relational Algebra Operations Explained with Examples
 
 ### A. Selection ($\sigma$)
 - **Purpose:** Unary horizontal filter that selects tuples (rows) satisfying a given Boolean predicate $P$.
@@ -86,3 +95,9 @@ Suppose the target book is **`'Database System Concepts'`** (`Book_ID = 201`):
 - **Syntax:** $R \bowtie_{\text{condition}} S$ or $R \bowtie S$
 - **Example on Library DB:**  
   $\text{ISSUE} \bowtie \text{BOOK}$ matches every `ISSUE` row with the corresponding `BOOK` row where `ISSUE.Book_ID = BOOK.Book_ID`, producing combined tuples `(Issue_ID, Student_ID, Book_ID, Issue_Date, Book_Name, Author, Price)` so we can see which book title and price correspond to each issue transaction.
+
+---
+
+<div align="center">
+  <a href="./Documentation.md">&larr; Back to Unit 02 Docs</a> &nbsp;&bull;&nbsp; <a href="../README.md">Repository Home</a>
+</div>

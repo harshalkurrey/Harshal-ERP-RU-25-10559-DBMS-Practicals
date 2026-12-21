@@ -2,160 +2,163 @@
 
 <img src="./assets/banner.svg" alt="DBMS Practical Assignment Banner" width="100%" />
 
-<br />
+<br /><br />
 
-[![Student](https://img.shields.io/badge/Student-Harshal-0EA5E9?style=for-the-badge&logo=bookstack&logoColor=white)](#-student-profile)
-[![Roll Number](https://img.shields.io/badge/Roll_No-RU--25--10559-6366F1?style=for-the-badge)](#-student-profile)
-[![Semester](https://img.shields.io/badge/Semester-3rd_Semester-10B981?style=for-the-badge)](#-project-overview)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0_InnoDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#-tech-stack)
-[![MongoDB](https://img.shields.io/badge/MongoDB-mongosh-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](#-tech-stack)
+[![Student](https://img.shields.io/badge/Student-Harshal-0EA5E9?style=for-the-badge)](#profile)
+[![Roll Number](https://img.shields.io/badge/Roll_No-RU--25--10559-6366F1?style=for-the-badge)](#profile)
+[![Semester](https://img.shields.io/badge/Semester-3rd_Semester-10B981?style=for-the-badge)](#overview)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0_InnoDB-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](#tech-stack)
+[![MongoDB](https://img.shields.io/badge/MongoDB-mongosh-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](#tech-stack)
 
 <p>
-  <a href="#-project-overview">Overview</a> •
-  <a href="#-curriculum-roadmap">Roadmap</a> •
-  <a href="#-practicals-showcase">Practicals</a> •
-  <a href="#-repository-structure">Structure</a> •
-  <a href="#-quick-start">Quick Start</a> •
-  <a href="#-submission-status">Status</a>
+  <a href="#overview">Overview</a> &nbsp;&bull;&nbsp;
+  <a href="#profile">Profile</a> &nbsp;&bull;&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;&bull;&nbsp;
+  <a href="#roadmap">Roadmap</a> &nbsp;&bull;&nbsp;
+  <a href="#practicals">Practicals</a> &nbsp;&bull;&nbsp;
+  <a href="#structure">Structure</a> &nbsp;&bull;&nbsp;
+  <a href="#quick-start">Quick Start</a> &nbsp;&bull;&nbsp;
+  <a href="#status">Status</a>
 </p>
 
 </div>
 
 ---
 
-## 📋 Project Overview
+<a id="overview"></a>
+## 01 · Project Overview
 
 A structured, end-to-end **Database Management System (DBMS)** practical repository for the **3rd Semester** curriculum. Every unit pairs **conceptual database theory** (ER diagrams, Relational Algebra, Functional Dependencies, 1NF–BCNF normalization, ACID guarantees) with **production-clean SQL (`MySQL 8.0`) and NoSQL (`MongoDB`) implementations**.
 
 > [!NOTE]
-> **Academic Submission Details**  
+> **Academic Submission Scope**  
 > This repository implements all **5 practical assignments** in full—including Chen-notation ER diagrams, step-by-step normalization proofs, stored procedures, triggers, DCL/TCL security demonstrations, and MongoDB aggregation pipelines.
 
 ---
 
-## 👤 Student Profile
+<a id="profile"></a>
+## 02 · Student Profile
 
 | Attribute | Details |
 | :--- | :--- |
 | **Student Name** | **Harshal** |
 | **Roll / ERP Number** | `RU-25-10559` |
-| **Course & Semester** | Database Management System (DBMS) — **3rd Semester** |
+| **Course &amp; Semester** | Database Management System (DBMS) — **3rd Semester** |
 | **GitHub Repository** | [`Harshal-ERP-RU-25-10559-DBMS-Practicals`](https://github.com/harshalkurrey/Harshal-ERP-RU-25-10559-DBMS-Practicals) *(Public)* |
 
 ---
 
-## 🛠️ Tech Stack
+<a id="tech-stack"></a>
+## 03 · Technology Stack
 
 | Layer | Technology | Role in Repository |
 | :--- | :--- | :--- |
 | **Relational DBMS** | **MySQL 8.0 (`InnoDB`)** | DDL, DML, Constraints, Views, Indexes, Joins, Transactions, Stored Procedures, Triggers, DCL |
-| **NoSQL DBMS** | **MongoDB (`mongosh`)** | Document collections, CRUD operations, `$lookup` & `$group` aggregation pipelines |
+| **NoSQL DBMS** | **MongoDB (`mongosh`)** | Document collections, CRUD operations, `$lookup` &amp; `$group` aggregation pipelines |
 | **Conceptual Modeling** | **Chen ER Notation** | Entities, attributes, primary/foreign keys, associative entities, and cardinality ratios |
-| **Formal Foundations** | **Relational Algebra & Normalization** | $\sigma$, $\pi$, $\bowtie$ expressions and formal UNF → 1NF → 2NF → 3NF → BCNF decomposition |
-| **Documentation** | **GitHub Flavored Markdown** | Unit-wise guides, schema tables, sample queries, and execution instructions |
+| **Formal Foundations** | **Relational Algebra &amp; Normalization** | Selection ($\sigma$), Projection ($\pi$), Join ($\bowtie$), and formal UNF to BCNF decomposition |
+| **Documentation** | **GitHub Flavored Markdown &amp; SVG** | Unified multi-unit documentation with vector diagrams and schema references |
 
 ---
 
-## 🗺️ Curriculum Roadmap
+<a id="roadmap"></a>
+## 04 · Curriculum Roadmap
 
-```mermaid
-flowchart LR
-    U1["Unit 1<br/>College DB<br/>(ER Model & 3-Schema)"] --> U2["Unit 2<br/>Library DB<br/>(Keys & Rel. Algebra)"]
-    U2 --> U3["Unit 3<br/>Result System<br/>(SQL, Views, DCL/TCL)"]
-    U3 --> U4["Unit 4<br/>Online Shopping<br/>(BCNF & ACID Txns)"]
-    U4 --> U5["Unit 5<br/>Hospital System<br/>(Triggers & MongoDB)"]
-```
+<p align="center">
+  <img src="./assets/roadmap.svg" alt="5-Unit DBMS Curriculum Roadmap" width="100%" />
+</p>
 
 ---
 
-## 📚 Practicals Showcase
+<a id="practicals"></a>
+## 05 · Practicals Showcase
 
 <table>
   <thead>
     <tr>
-      <th width="110">Unit</th>
-      <th width="230">Domain &amp; Database</th>
+      <th width="100">Unit</th>
+      <th width="220">Domain &amp; Database</th>
       <th>Key Concepts Implemented</th>
-      <th width="230">Quick Links</th>
+      <th width="250">Artifacts</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong><a href="./Unit-1/">Unit 1</a></strong></td>
+      <td><strong><a href="./Unit-1/Documentation.md">Unit 01</a></strong></td>
       <td><strong>College Management</strong><br/><code>college_db</code></td>
       <td>
-        • 5 entities: <code>DEPARTMENT</code>, <code>FACULTY</code>, <code>COURSE</code>, <code>STUDENT</code>, <code>ENROLLMENT</code><br/>
-        • Chen ER diagram &amp; ER-to-Relational mapping<br/>
-        • Primary/Foreign Key constraints &amp; Three-Schema Architecture
+        &bull; 5 entities: <code>DEPARTMENT</code>, <code>FACULTY</code>, <code>COURSE</code>, <code>STUDENT</code>, <code>ENROLLMENT</code><br/>
+        &bull; Chen ER diagram &amp; ER-to-Relational mapping<br/>
+        &bull; Primary/Foreign Key constraints &amp; Three-Schema Architecture
       </td>
       <td>
-        📄 <a href="./Unit-1/Unit-1.sql">Unit-1.sql</a><br/>
-        🖼️ <a href="./Unit-1/ER_Diagram.png">ER_Diagram.png</a><br/>
-        📘 <a href="./Unit-1/Documentation.md">Documentation.md</a>
+        <a href="./Unit-1/Unit-1.sql"><code>SQL</code> Unit-1.sql</a><br/>
+        <a href="./Unit-1/ER_Diagram.png"><code>IMG</code> ER_Diagram.png</a><br/>
+        <a href="./Unit-1/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
     <tr>
-      <td><strong><a href="./Unit-2/">Unit 2</a></strong></td>
+      <td><strong><a href="./Unit-2/Documentation.md">Unit 02</a></strong></td>
       <td><strong>Library Management</strong><br/><code>library_db</code></td>
       <td>
-        • <code>STUDENT</code>, <code>BOOK</code>, and <code>ISSUE</code> relations<br/>
-        • Primary, Candidate &amp; Foreign Key analysis<br/>
-        • Selection (σ), Projection (π), Join (⋈) expressions &amp; SQL equivalents
+        &bull; <code>STUDENT</code>, <code>BOOK</code>, and <code>ISSUE</code> relations<br/>
+        &bull; Primary, Candidate &amp; Foreign Key analysis<br/>
+        &bull; Selection (&sigma;), Projection (&pi;), Join (&bowtie;) expressions &amp; SQL equivalents
       </td>
       <td>
-        📄 <a href="./Unit-2/Unit-2.sql">Unit-2.sql</a><br/>
-        🖼️ <a href="./Unit-2/ER_Diagram.png">ER_Diagram.png</a><br/>
-        ∑ <a href="./Unit-2/Relational_Algebra.md">Relational_Algebra.md</a><br/>
-        📘 <a href="./Unit-2/Documentation.md">Documentation.md</a>
+        <a href="./Unit-2/Unit-2.sql"><code>SQL</code> Unit-2.sql</a><br/>
+        <a href="./Unit-2/ER_Diagram.png"><code>IMG</code> ER_Diagram.png</a><br/>
+        <a href="./Unit-2/Relational_Algebra.md"><code>ALG</code> Relational_Algebra.md</a><br/>
+        <a href="./Unit-2/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
     <tr>
-      <td><strong><a href="./Unit-3/">Unit 3</a></strong></td>
+      <td><strong><a href="./Unit-3/Documentation.md">Unit 03</a></strong></td>
       <td><strong>Student Results</strong><br/><code>result_management_db</code></td>
       <td>
-        • 10+ student records across <code>STUDENT</code>, <code>SUBJECT</code>, <code>RESULT</code><br/>
-        • <code>PK</code>, <code>FK</code>, <code>UNIQUE</code>, <code>NOT NULL</code>, Aggregates, <code>GROUP BY</code>/<code>HAVING</code><br/>
-        • <code>VIEW</code>, <code>INDEX</code>, <code>JOIN</code>, Subqueries, DCL (<code>GRANT</code>/<code>REVOKE</code>) &amp; TCL
+        &bull; 10+ student records across <code>STUDENT</code>, <code>SUBJECT</code>, <code>RESULT</code><br/>
+        &bull; <code>PK</code>, <code>FK</code>, <code>UNIQUE</code>, <code>NOT NULL</code>, Aggregates, <code>GROUP BY</code>/<code>HAVING</code><br/>
+        &bull; <code>VIEW</code>, <code>INDEX</code>, <code>JOIN</code>, Subqueries, DCL (<code>GRANT</code>/<code>REVOKE</code>) &amp; TCL
       </td>
       <td>
-        📄 <a href="./Unit-3/Unit-3.sql">Unit-3.sql</a><br/>
-        📘 <a href="./Unit-3/Documentation.md">Documentation.md</a>
+        <a href="./Unit-3/Unit-3.sql"><code>SQL</code> Unit-3.sql</a><br/>
+        <a href="./Unit-3/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
     <tr>
-      <td><strong><a href="./Unit-4/">Unit 4</a></strong></td>
+      <td><strong><a href="./Unit-4/Documentation.md">Unit 04</a></strong></td>
       <td><strong>Online Shopping</strong><br/><code>online_shopping_db</code></td>
       <td>
-        • Full decomposition: UNF → 1NF → 2NF → 3NF → BCNF check<br/>
-        • <code>START TRANSACTION</code>, <code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code><br/>
-        • Purchase &amp; stock update workflow mapped to ACID properties
+        &bull; Full decomposition: UNF &rarr; 1NF &rarr; 2NF &rarr; 3NF &rarr; BCNF check<br/>
+        &bull; <code>START TRANSACTION</code>, <code>COMMIT</code>, <code>ROLLBACK</code>, <code>SAVEPOINT</code><br/>
+        &bull; Purchase &amp; stock update workflow mapped to ACID properties
       </td>
       <td>
-        📄 <a href="./Unit-4/Unit-4.sql">Unit-4.sql</a><br/>
-        📐 <a href="./Unit-4/Normalization.md">Normalization.md</a><br/>
-        📘 <a href="./Unit-4/Documentation.md">Documentation.md</a>
+        <a href="./Unit-4/Unit-4.sql"><code>SQL</code> Unit-4.sql</a><br/>
+        <a href="./Unit-4/Normalization.md"><code>NRM</code> Normalization.md</a><br/>
+        <a href="./Unit-4/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
     <tr>
-      <td><strong><a href="./Unit-5/">Unit 5</a></strong></td>
+      <td><strong><a href="./Unit-5/Documentation.md">Unit 05</a></strong></td>
       <td><strong>Hospital Management</strong><br/><code>hospital_db</code> &amp; <code>HospitalDB</code></td>
       <td>
-        • <strong>MySQL:</strong> Stored procedures, <code>AFTER INSERT</code> audit trigger, users, <code>GRANT</code>/<code>REVOKE</code>, <code>mysqldump</code> backup<br/>
-        • <strong>MongoDB:</strong> <code>patients</code>, <code>doctors</code>, <code>appointments</code> CRUD &amp; aggregation
+        &bull; <strong>MySQL:</strong> Stored procedures, <code>AFTER INSERT</code> audit trigger, users, <code>GRANT</code>/<code>REVOKE</code>, <code>mysqldump</code> backup<br/>
+        &bull; <strong>MongoDB:</strong> <code>patients</code>, <code>doctors</code>, <code>appointments</code> CRUD &amp; aggregation
       </td>
       <td>
-        🐬 <a href="./Unit-5/Unit-5_MySQL.sql">Unit-5_MySQL.sql</a><br/>
-        🍃 <a href="./Unit-5/Unit-5_MongoDB.js">Unit-5_MongoDB.js</a><br/>
-        📘 <a href="./Unit-5/Documentation.md">Documentation.md</a>
+        <a href="./Unit-5/Unit-5_MySQL.sql"><code>SQL</code> Unit-5_MySQL.sql</a><br/>
+        <a href="./Unit-5/Unit-5_MongoDB.js"><code>MQL</code> Unit-5_MongoDB.js</a><br/>
+        <a href="./Unit-5/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
   </tbody>
 </table>
 
-### 🖼️ Interactive Diagram & Proof Previews
+### Interactive Diagram &amp; Proof Previews
 
 <details>
-<summary><strong>Preview Unit 1 ER Diagram — College Management System</strong> (click to expand)</summary>
+<summary><strong>Preview Unit 01 ER Diagram — College Management System</strong> (expand)</summary>
 <br/>
 <p align="center">
   <img src="./Unit-1/ER_Diagram.png" alt="Unit 1 College Management ER Diagram" width="92%" />
@@ -163,7 +166,7 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>Preview Unit 2 ER Diagram — Library Management System</strong> (click to expand)</summary>
+<summary><strong>Preview Unit 02 ER Diagram — Library Management System</strong> (expand)</summary>
 <br/>
 <p align="center">
   <img src="./Unit-2/ER_Diagram.png" alt="Unit 2 Library Management ER Diagram" width="92%" />
@@ -171,18 +174,19 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>Quick Summary — Unit 4 Normalization Pipeline (UNF → BCNF)</strong> (click to expand)</summary>
+<summary><strong>Summary — Unit 04 Normalization Pipeline (UNF &rarr; BCNF)</strong> (expand)</summary>
 
 1. **UNF:** `Order_ID, Customer_ID, Customer_Name, Customer_Address, Product_ID, Product_Name, Quantity, Price`
 2. **1NF:** `ORDER_1NF (Order_ID [PK], Product_ID [PK], Customer_ID, Customer_Name, Customer_Address, Product_Name, Quantity, Price)`
-3. **2NF:** Removes partial dependencies into `ORDERS_2NF`, `PRODUCTS_2NF`, and `ORDER_ITEMS_2NF`
-4. **3NF & BCNF:** Removes transitive dependency `Order_ID → Customer_ID → Customer_Name, Customer_Address` into `CUSTOMERS`, `PRODUCTS`, `ORDERS`, and `ORDER_ITEMS` (every determinant is a superkey → already in **BCNF**).
+3. **2NF:** Eliminates partial dependencies into `ORDERS_2NF`, `PRODUCTS_2NF`, and `ORDER_ITEMS_2NF`
+4. **3NF &amp; BCNF:** Eliminates transitive dependency `Order_ID -> Customer_ID -> Customer_Name, Customer_Address` into `CUSTOMERS`, `PRODUCTS`, `ORDERS`, and `ORDER_ITEMS` (every determinant is a superkey, so the schema is already in **BCNF**).
 
 </details>
 
 ---
 
-## 📁 Repository Structure
+<a id="structure"></a>
+## 06 · Repository Structure
 
 ```text
 Harshal-ERP-RU-25-10559-DBMS-Practicals/
@@ -190,7 +194,11 @@ Harshal-ERP-RU-25-10559-DBMS-Practicals/
 ├── README.md
 ├── .gitignore
 ├── assets/
-│   └── banner.svg
+│   ├── banner.svg
+│   ├── roadmap.svg
+│   ├── status-ready.svg
+│   ├── status-pending.svg
+│   └── unit-1.svg ... unit-5.svg
 │
 ├── Unit-1/
 │   ├── Unit-1.sql                  # College DB schema, sample data & verification queries
@@ -227,9 +235,10 @@ Harshal-ERP-RU-25-10559-DBMS-Practicals/
 
 ---
 
-## ⚡ Quick Start
+<a id="quick-start"></a>
+## 07 · Quick Start
 
-### 1. Execute MySQL Scripts (Units 1 – 5)
+### Execute MySQL Scripts (Units 01 – 05)
 
 Run each script sequentially in **MySQL 8.0+** from the repository root (`--table` prints formatted ASCII output tables):
 
@@ -242,7 +251,7 @@ mysql -u root -p --table < Unit-5/Unit-5_MySQL.sql
 ```
 
 <details>
-<summary><strong>Unit 5 Backup &amp; Recovery Commands (<code>mysqldump</code>)</strong></summary>
+<summary><strong>Unit 05 Backup &amp; Recovery Commands (<code>mysqldump</code>)</strong></summary>
 
 ```bash
 # Take full logical backup including stored procedures and triggers
@@ -255,7 +264,7 @@ mysql -u root -p hospital_db < Unit-5/hospital_db_backup.sql
 
 </details>
 
-### 2. Execute MongoDB Script (Unit 5)
+### Execute MongoDB Script (Unit 05)
 
 Ensure `mongod` is running locally (default `mongodb://127.0.0.1:27017`) and execute via **`mongosh`**:
 
@@ -265,23 +274,24 @@ mongosh --file Unit-5/Unit-5_MongoDB.js
 
 ---
 
-## 📊 Submission Status
+<a id="status"></a>
+## 08 · Submission Status
 
 > [!IMPORTANT]
-> **Current Verification Checklist**  
-> All SQL scripts, MongoDB script, ER diagrams, normalization proofs, relational algebra expressions, and documentation files are **complete and pushed**. Live database execution screenshots (`Output_Screenshot.png`) are queued for the next commit once MySQL authentication and MongoDB are configured.
+> **Verification Summary**  
+> All SQL scripts, MongoDB script, ER diagrams, normalization proofs, relational algebra expressions, and documentation files are **complete and pushed**. Live execution screenshots (`Output_Screenshot.png`) are queued for the next commit once MySQL authentication and MongoDB are configured.
 
-| Deliverable | Unit 1 | Unit 2 | Unit 3 | Unit 4 | Unit 5 |
+| Deliverable | Unit 01 | Unit 02 | Unit 03 | Unit 04 | Unit 05 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **SQL / MongoDB Scripts** | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **ER Diagram / Theory Docs** | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Unit Documentation (`Documentation.md`)** | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Execution Screenshot (`Output_Screenshot.png`)** | ⏳ | ⏳ | ⏳ | ⏳ | ⏳ |
+| **SQL / MongoDB Scripts** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
+| **ER Diagram / Theory Docs** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
+| **Unit Documentation** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
+| **Execution Screenshot** | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> |
 
 ---
 
 <div align="center">
 
-<sub>Prepared by <strong>Harshal</strong> (<code>RU-25-10559</code>) • 3rd Semester DBMS Practical Assignment • <a href="#-project-overview">Back to top ↑</a></sub>
+<sub>Prepared by <strong>Harshal</strong> (<code>RU-25-10559</code>) &nbsp;&bull;&nbsp; 3rd Semester DBMS Practical Assignment &nbsp;&bull;&nbsp; <a href="#overview">Back to top &uarr;</a></sub>
 
 </div>

@@ -1,15 +1,27 @@
-# Unit 5 – Database Programming, Security and Modern Database Applications
+<div align="center">
 
-## Practical 5: Hospital Management System Using Stored Procedures, Triggers and MongoDB
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <a href="../Unit-1/Documentation.md">Unit 01</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-2/Documentation.md">Unit 02</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-3/Documentation.md">Unit 03</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-4/Documentation.md">Unit 04</a> &nbsp;&bull;&nbsp;
+  <strong>Unit 05</strong>
+</p>
 
-**Student Name:** Harshal  
-**Roll Number:** RU-25-10559  
-**Subject:** Database Management System (DBMS) – 3rd Semester  
-**Tools Used:** MySQL 8.0 & MongoDB (`mongosh`)  
+<img src="../assets/unit-5.svg" alt="Unit 05 - DB Programming, Security and NoSQL" width="100%" />
+
+<p>
+  <a href="./Unit-5_MySQL.sql"><code>SQL</code> Unit-5_MySQL.sql</a> &nbsp;&bull;&nbsp;
+  <a href="./Unit-5_MongoDB.js"><code>MQL</code> Unit-5_MongoDB.js</a> &nbsp;&bull;&nbsp;
+  <strong>Student:</strong> Harshal (<code>RU-25-10559</code>)
+</p>
+
+</div>
 
 ---
 
-## PART A: MySQL Implementation (`Unit-5_MySQL.sql`)
+## 01 · Part A — MySQL Implementation (`Unit-5_MySQL.sql`)
 
 ### 1. Schema Design (`hospital_db`)
 - **`PATIENT`** (`Patient_ID` [PK, `AUTO_INCREMENT`], `Patient_Name`, `Age`, `Gender`)
@@ -54,7 +66,7 @@ Database backup protects against hardware failures, accidental `DROP`/`DELETE` e
 
 ---
 
-## PART B: MongoDB Implementation (`Unit-5_MongoDB.js`)
+## 02 · Part B — MongoDB Implementation (`Unit-5_MongoDB.js`)
 
 Implemented for **`HospitalDB`** using `mongosh` in [`Unit-5_MongoDB.js`](./Unit-5_MongoDB.js):
 1. **Database & Collections:** Switches to `HospitalDB` via `db.getSiblingDB("HospitalDB")` and creates `patients`, `doctors`, and `appointments`.
@@ -77,6 +89,15 @@ Implemented for **`HospitalDB`** using `mongosh` in [`Unit-5_MongoDB.js`](./Unit
 
 ---
 
-## Execution Output Screenshot
+## 03 · Execution Output Screenshot
 
-> *Pending MySQL 8.0 and MongoDB execution:* Genuine `Output_Screenshot.png` (and sample `mysqldump` backup) will be captured and added to this folder once MySQL authentication and MongoDB environment setup are completed.
+<p><img src="../assets/status-pending.svg" alt="Pending" /></p>
+
+> [!IMPORTANT]
+> **Pending MySQL 8.0 & MongoDB Execution:** Genuine `Output_Screenshot.png` (and sample `mysqldump` backup) will be captured and added to this folder once MySQL authentication and MongoDB environment setup are completed.
+
+---
+
+<div align="center">
+  <a href="../Unit-4/Documentation.md">&larr; Previous: Unit 04</a> &nbsp;&bull;&nbsp; <a href="../README.md">Repository Home</a>
+</div>

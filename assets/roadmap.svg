@@ -1,0 +1,98 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rmBg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="25%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="75%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Container -->
+  <rect x="2" y="2" width="1196" height="216" rx="16" fill="url(#rmBg)" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Connector Track -->
+  <line x1="130" y1="54" x2="1070" y2="54" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+  <line x1="130" y1="54" x2="1070" y2="54" stroke="url(#lineGrad)" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <!-- CARD 1: UNIT 1 -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="212" height="172" rx="12" fill="#111C33" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="16" y="16" width="66" height="22" rx="6" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="49" y="31" text-anchor="middle" fill="#38BDF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">UNIT 01</text>
+    <!-- Vector ER Icon -->
+    <rect x="166" y="17" width="14" height="10" rx="2" stroke="#38BDF8" stroke-width="1.5"/>
+    <rect x="186" y="23" width="12" height="10" rx="2" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="180" y1="22" x2="186" y2="28" stroke="#38BDF8" stroke-width="1.3"/>
+    <text x="16" y="66" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">College Database</text>
+    <text x="16" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">ER Model &amp; Mapping</text>
+    <line x1="16" y1="106" x2="196" y2="106" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="127" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• 5 Entities &amp; Cardinality</text>
+    <text x="16" y="147" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• 3-Schema Architecture</text>
+  </g>
+
+  <!-- CARD 2: UNIT 2 -->
+  <g transform="translate(259, 24)">
+    <rect x="0" y="0" width="212" height="172" rx="12" fill="#111C33" stroke="#2E2E68" stroke-width="1.5"/>
+    <rect x="16" y="16" width="66" height="22" rx="6" fill="#6366F1" fill-opacity="0.18" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="49" y="31" text-anchor="middle" fill="#818CF8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">UNIT 02</text>
+    <!-- Vector Key/Relation Icon -->
+    <circle cx="173" cy="24" r="5" stroke="#818CF8" stroke-width="1.5"/>
+    <line x1="178" y1="24" x2="194" y2="24" stroke="#818CF8" stroke-width="1.5"/>
+    <line x1="189" y1="24" x2="189" y2="29" stroke="#818CF8" stroke-width="1.5"/>
+    <text x="16" y="66" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Library System</text>
+    <text x="16" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Keys &amp; Relational Algebra</text>
+    <line x1="16" y1="106" x2="196" y2="106" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="127" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• PK / CK / FK Mapping</text>
+    <text x="16" y="147" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• Sigma, Pi &amp; Natural Join</text>
+  </g>
+
+  <!-- CARD 3: UNIT 3 -->
+  <g transform="translate(494, 24)">
+    <rect x="0" y="0" width="212" height="172" rx="12" fill="#111C33" stroke="#3B2D6E" stroke-width="1.5"/>
+    <rect x="16" y="16" width="66" height="22" rx="6" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.45"/>
+    <text x="49" y="31" text-anchor="middle" fill="#A78BFA" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">UNIT 03</text>
+    <!-- Vector Table Icon -->
+    <rect x="168" y="17" width="24" height="18" rx="2" stroke="#A78BFA" stroke-width="1.5"/>
+    <line x1="168" y1="23" x2="192" y2="23" stroke="#A78BFA" stroke-width="1.3"/>
+    <line x1="180" y1="23" x2="180" y2="35" stroke="#A78BFA" stroke-width="1.3"/>
+    <text x="16" y="66" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Student Results</text>
+    <text x="16" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">SQL, Views, DCL &amp; TCL</text>
+    <line x1="16" y1="106" x2="196" y2="106" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="127" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• Aggregates, JOIN &amp; Index</text>
+    <text x="16" y="147" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• GRANT, REVOKE &amp; Savepoints</text>
+  </g>
+
+  <!-- CARD 4: UNIT 4 -->
+  <g transform="translate(729, 24)">
+    <rect x="0" y="0" width="212" height="172" rx="12" fill="#111C33" stroke="#1B4D45" stroke-width="1.5"/>
+    <rect x="16" y="16" width="66" height="22" rx="6" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="49" y="31" text-anchor="middle" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">UNIT 04</text>
+    <!-- Vector Txn/Flow Icon -->
+    <polyline points="168,28 176,20 183,27 192,18" stroke="#34D399" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="16" y="66" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Online Shopping</text>
+    <text x="16" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Normalization &amp; ACID</text>
+    <line x1="16" y1="106" x2="196" y2="106" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="127" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• 1NF -&gt; 2NF -&gt; 3NF -&gt; BCNF</text>
+    <text x="16" y="147" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• Stock Purchase Transactions</text>
+  </g>
+
+  <!-- CARD 5: UNIT 5 -->
+  <g transform="translate(964, 24)">
+    <rect x="0" y="0" width="212" height="172" rx="12" fill="#111C33" stroke="#154F52" stroke-width="1.5"/>
+    <rect x="16" y="16" width="66" height="22" rx="6" fill="#14B8A6" fill-opacity="0.16" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <text x="49" y="31" text-anchor="middle" fill="#2DD4BF" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.8">UNIT 05</text>
+    <!-- Vector Shield/Node Icon -->
+    <path d="M180 16 L190 20 V27 C190 32 185 35 180 37 C175 35 170 32 170 27 V20 Z" stroke="#2DD4BF" stroke-width="1.5" fill="none"/>
+    <text x="16" y="66" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Hospital System</text>
+    <text x="16" y="88" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">MySQL &amp; MongoDB</text>
+    <line x1="16" y1="106" x2="196" y2="106" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="127" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• Procedures, Triggers &amp; DCL</text>
+    <text x="16" y="147" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">• CRUD &amp; $lookup Pipelines</text>
+  </g>
+</svg>

@@ -1,21 +1,33 @@
-# Unit 1 – Introduction to DBMS
+<div align="center">
 
-## Practical 1: Design and Implementation of a College Database Using ER Model
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <strong>Unit 01</strong> &nbsp;&bull;&nbsp;
+  <a href="../Unit-2/Documentation.md">Unit 02</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-3/Documentation.md">Unit 03</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-4/Documentation.md">Unit 04</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-5/Documentation.md">Unit 05</a>
+</p>
 
-**Student Name:** Harshal  
-**Roll Number:** RU-25-10559  
-**Subject:** Database Management System (DBMS) – 3rd Semester  
-**Tool Used:** MySQL 8.0  
+<img src="../assets/unit-1.svg" alt="Unit 01 - Introduction to DBMS" width="100%" />
+
+<p>
+  <a href="./Unit-1.sql"><code>SQL</code> Unit-1.sql</a> &nbsp;&bull;&nbsp;
+  <a href="./ER_Diagram.png"><code>IMG</code> ER_Diagram.png</a> &nbsp;&bull;&nbsp;
+  <strong>Student:</strong> Harshal (<code>RU-25-10559</code>)
+</p>
+
+</div>
 
 ---
 
-## 1. Objective
+## 01 · Objective
 
 Design and implement a relational database for a **College Management System** (`college_db`) starting from conceptual ER modeling, converting the ER diagram into normalized relational tables with primary and foreign key constraints, and mapping the design onto the **Three-Schema Architecture**.
 
 ---
 
-## 2. Identification of Entities and Suitable Attributes
+## 02 · Identification of Entities and Suitable Attributes
 
 The college management domain is modeled using five core entities:
 
@@ -29,7 +41,7 @@ The college management domain is modeled using five core entities:
 
 ---
 
-## 3. Primary Keys, Relationships, and Cardinality
+## 03 · Primary Keys, Relationships, and Cardinality
 
 ### Relationships Summary
 
@@ -46,15 +58,16 @@ The college management domain is modeled using five core entities:
 
 ---
 
-## 4. ER Diagram
+## 04 · ER Diagram
 
 ![College Database ER Diagram](./ER_Diagram.png)
 
-> The diagram uses Chen ER notation: rectangles represent strong entities, double rectangles represent associative entities (`ENROLLMENT`), diamonds represent relationships with cardinality ratios (`1 : N`), and ovals represent attributes (solid underline = Primary Key, dashed underline = Foreign Key reference).
+> [!NOTE]
+> **Diagram Notation:** Rectangles represent strong entities, double rectangles represent associative entities (`ENROLLMENT`), diamonds represent relationships with cardinality ratios (`1 : N`), and ovals represent attributes (solid underline = Primary Key, dashed underline = Foreign Key reference).
 
 ---
 
-## 5. ER-to-Relational Table Conversion
+## 05 · ER-to-Relational Table Conversion
 
 Following standard ER-to-Relational mapping rules:
 
@@ -74,7 +87,7 @@ Following standard ER-to-Relational mapping rules:
 
 ---
 
-## 6. Primary Key and Foreign Key Constraints Implemented
+## 06 · Primary Key and Foreign Key Constraints Implemented
 
 | Table | Primary Key | Foreign Key(s) & Referential Actions | Additional Constraints |
 |---|---|---|---|
@@ -88,7 +101,7 @@ The full executable SQL script is available in [`Unit-1.sql`](./Unit-1.sql).
 
 ---
 
-## 7. Three-Schema Architecture (Using the College Database Example)
+## 07 · Three-Schema Architecture (Using the College Database Example)
 
 The **ANSI-SPARC Three-Schema Architecture** separates user applications from the physical database through three levels of abstraction:
 
@@ -128,6 +141,15 @@ The **ANSI-SPARC Three-Schema Architecture** separates user applications from th
 
 ---
 
-## 8. Execution Output Screenshot
+## 08 · Execution Output Screenshot
 
-> *Pending MySQL 8.0 execution:* Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+<p><img src="../assets/status-pending.svg" alt="Pending" /></p>
+
+> [!IMPORTANT]
+> **Pending MySQL 8.0 Execution:** Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+
+---
+
+<div align="center">
+  <a href="../README.md">Repository Home</a> &nbsp;&bull;&nbsp; <a href="../Unit-2/Documentation.md">Next: Unit 02 &rarr;</a>
+</div>

@@ -1,11 +1,20 @@
-# Unit 4 – Step-by-Step Normalization (UNF → 1NF → 2NF → 3NF → BCNF)
+<div align="center">
 
-**Practical 4:** Online Shopping System  
-**Student Name:** Harshal | **Roll Number:** RU-25-10559  
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <a href="./Documentation.md">Unit 04 Docs</a> &nbsp;&bull;&nbsp;
+  <strong>Normalization</strong> &nbsp;&bull;&nbsp;
+  <a href="./Unit-4.sql"><code>SQL</code> Unit-4.sql</a> &nbsp;&bull;&nbsp;
+  <a href="./Normalization.txt"><code>TXT</code> Normalization.txt</a>
+</p>
+
+<img src="../assets/unit-4.svg" alt="Unit 04 - Step-by-Step Normalization" width="100%" />
+
+</div>
 
 ---
 
-## Given Unnormalized Relation
+## 00 · Given Unnormalized Relation
 
 ```
 ONLINE_SHOPPING (Order_ID, Customer_ID, Customer_Name, Customer_Address, Product_ID, Product_Name, Quantity, Price)
@@ -24,7 +33,7 @@ In an unnormalized order sheet, a single order row contains repeating groups of 
 
 ---
 
-## Step 1: Identify Functional Dependencies (FDs)
+## 01 · Identify Functional Dependencies (FDs)
 
 Analyzing the business rules of the Online Shopping System:
 
@@ -42,7 +51,7 @@ Analyzing the business rules of the Online Shopping System:
 
 ---
 
-## Step 2: First Normal Form (1NF)
+## 02 · First Normal Form (1NF)
 
 **Rule:** Eliminate repeating groups so every attribute holds atomic (single) values and define a Primary Key.
 
@@ -63,7 +72,7 @@ Analyzing the business rules of the Online Shopping System:
 
 ---
 
-## Step 3: Second Normal Form (2NF)
+## 03 · Second Normal Form (2NF)
 
 **Rule:** Relation must be in **1NF** and contain **no partial dependencies** (no non-prime attribute may depend on a proper subset of the composite key `{Order_ID, Product_ID}`).
 
@@ -82,7 +91,7 @@ Analyzing the business rules of the Online Shopping System:
 
 ---
 
-## Step 4: Third Normal Form (3NF)
+## 04 · Third Normal Form (3NF)
 
 **Rule:** Relation must be in **2NF** and contain **no transitive dependencies** of non-prime attributes on any candidate key (i.e., if $X \rightarrow Y$ and $Y \rightarrow Z$ where $Y$ is not a superkey and $Z$ is non-prime, decompose).
 
@@ -100,7 +109,7 @@ Analyzing the business rules of the Online Shopping System:
 
 ---
 
-## Step 5: Boyce-Codd Normal Form (BCNF) Analysis
+## 05 · Boyce-Codd Normal Form (BCNF) Analysis
 
 **Definition:** A relation $R$ is in **BCNF** if for every non-trivial functional dependency $X \rightarrow Y$ that holds in $R$, $X$ is a **superkey** of $R$.
 
@@ -113,6 +122,12 @@ Let us test every relation in our 3NF schema:
 | **ORDERS** | `Order_ID -> Customer_ID, Order_Date` | `{Order_ID}` | Yes (Primary Key) | **Yes** |
 | **ORDER_ITEMS** | `(Order_ID, Product_ID) -> Quantity` | `{Order_ID, Product_ID}` | Yes (Composite PK) | **Yes** |
 
-### Conclusion
-Because every determinant in all four 3NF tables is already a candidate key (and therefore a superkey), **the schema is already in BCNF and no further decomposition is required.**
-*(By contrast, BCNF requires further decomposition beyond 3NF only when a relation has multiple overlapping composite candidate keys and a non-key or prime determinant inside one key determines part of another candidate key.)*
+> [!NOTE]
+> **BCNF Conclusion:** Because every determinant in all four 3NF tables is already a candidate key (and therefore a superkey), **the schema is already in BCNF and no further decomposition is required.**
+> *(By contrast, BCNF requires further decomposition beyond 3NF only when a relation has multiple overlapping composite candidate keys and a non-key or prime determinant inside one key determines part of another candidate key.)*
+
+---
+
+<div align="center">
+  <a href="./Documentation.md">&larr; Back to Unit 04 Docs</a> &nbsp;&bull;&nbsp; <a href="../README.md">Repository Home</a>
+</div>

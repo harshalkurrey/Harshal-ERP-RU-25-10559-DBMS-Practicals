@@ -1,21 +1,32 @@
-# Unit 3 – SQL Programming
+<div align="center">
 
-## Practical 3: Student Result Management System Using SQL
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <a href="../Unit-1/Documentation.md">Unit 01</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-2/Documentation.md">Unit 02</a> &nbsp;&bull;&nbsp;
+  <strong>Unit 03</strong> &nbsp;&bull;&nbsp;
+  <a href="../Unit-4/Documentation.md">Unit 04</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-5/Documentation.md">Unit 05</a>
+</p>
 
-**Student Name:** Harshal  
-**Roll Number:** RU-25-10559  
-**Subject:** Database Management System (DBMS) – 3rd Semester  
-**Tool Used:** MySQL 8.0  
+<img src="../assets/unit-3.svg" alt="Unit 03 - SQL Programming" width="100%" />
+
+<p>
+  <a href="./Unit-3.sql"><code>SQL</code> Unit-3.sql</a> &nbsp;&bull;&nbsp;
+  <strong>Student:</strong> Harshal (<code>RU-25-10559</code>)
+</p>
+
+</div>
 
 ---
 
-## 1. Objective
+## 01 · Objective
 
 Implement a complete **Student Result Management System** (`result_management_db`) using MySQL 8.0 covering DDL, DML, integrity constraints (`PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, `CHECK`), `SELECT` filtering, `UPDATE`/`DELETE`, aggregate functions, `GROUP BY`/`HAVING`/`ORDER BY`, `VIEW`, `INDEX`, `JOIN` and nested queries, as well as **DCL** (`GRANT`/`REVOKE`) and **TCL** (`START TRANSACTION`, `SAVEPOINT`, `ROLLBACK`, `COMMIT`).
 
 ---
 
-## 2. Database Schema
+## 02 · Database Schema
 
 1. **STUDENT** (`Student_ID` [PK], `Student_Name`, `Department`, `Semester`)
 2. **SUBJECT** (`Subject_ID` [PK], `Subject_Name` [UNIQUE], `Credits`)
@@ -23,7 +34,7 @@ Implement a complete **Student Result Management System** (`result_management_db
 
 ---
 
-## 3. Summary of Implemented Tasks
+## 03 · Summary of Implemented Tasks
 
 | Task | SQL Feature | Implementation Details in [`Unit-3.sql`](./Unit-3.sql) |
 |---|---|---|
@@ -41,7 +52,7 @@ Implement a complete **Student Result Management System** (`result_management_db
 
 ---
 
-## 4. Explanation of DCL and TCL Commands
+## 04 · Explanation of DCL and TCL Commands
 
 ### Data Control Language (DCL)
 DCL commands manage database access rights and security:
@@ -63,10 +74,20 @@ TCL commands manage changes made by DML statements (`INSERT`, `UPDATE`, `DELETE`
 - **`COMMIT`:** Permanently persists all active changes in the transaction to disk.
 - **`ROLLBACK`:** Aborts the entire active transaction and restores the database to its pre-transaction state.
 
-> **Note:** In MySQL, DDL and DCL statements trigger an implicit commit. Therefore, [`Unit-3.sql`](./Unit-3.sql) executes DCL commands before the TCL transaction block so savepoint rollbacks behave deterministically.
+> [!TIP]
+> **Implicit Commit Rule:** In MySQL, DDL and DCL statements trigger an implicit commit. Therefore, [`Unit-3.sql`](./Unit-3.sql) executes DCL commands before the TCL transaction block so savepoint rollbacks behave deterministically.
 
 ---
 
-## 5. Execution Output Screenshot
+## 05 · Execution Output Screenshot
 
-> *Pending MySQL 8.0 execution:* Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+<p><img src="../assets/status-pending.svg" alt="Pending" /></p>
+
+> [!IMPORTANT]
+> **Pending MySQL 8.0 Execution:** Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+
+---
+
+<div align="center">
+  <a href="../Unit-2/Documentation.md">&larr; Previous: Unit 02</a> &nbsp;&bull;&nbsp; <a href="../README.md">Repository Home</a> &nbsp;&bull;&nbsp; <a href="../Unit-4/Documentation.md">Next: Unit 04 &rarr;</a>
+</div>

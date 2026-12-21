@@ -1,21 +1,33 @@
-# Unit 4 – Normalization and Transactions
+<div align="center">
 
-## Practical 4: Database Normalization and Transaction Management for an Online Shopping System
+<p>
+  <a href="../README.md">Repository Home</a> &nbsp;/&nbsp;
+  <a href="../Unit-1/Documentation.md">Unit 01</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-2/Documentation.md">Unit 02</a> &nbsp;&bull;&nbsp;
+  <a href="../Unit-3/Documentation.md">Unit 03</a> &nbsp;&bull;&nbsp;
+  <strong>Unit 04</strong> &nbsp;&bull;&nbsp;
+  <a href="../Unit-5/Documentation.md">Unit 05</a>
+</p>
 
-**Student Name:** Harshal  
-**Roll Number:** RU-25-10559  
-**Subject:** Database Management System (DBMS) – 3rd Semester  
-**Tool Used:** MySQL 8.0 (`InnoDB` storage engine)  
+<img src="../assets/unit-4.svg" alt="Unit 04 - Normalization and Transactions" width="100%" />
+
+<p>
+  <a href="./Unit-4.sql"><code>SQL</code> Unit-4.sql</a> &nbsp;&bull;&nbsp;
+  <a href="./Normalization.md"><code>NRM</code> Normalization.md</a> &nbsp;&bull;&nbsp;
+  <strong>Student:</strong> Harshal (<code>RU-25-10559</code>)
+</p>
+
+</div>
 
 ---
 
-## 1. Objective
+## 01 · Objective
 
 Normalize an unnormalized **Online Shopping System** dataset step-by-step from **UNF → 1NF → 2NF → 3NF → BCNF**, implement the normalized schema in MySQL 8.0, demonstrate transaction management (`START TRANSACTION`, `COMMIT`, `ROLLBACK`, `SAVEPOINT`), implement an order-purchase transaction with inventory stock updates, and explain **ACID** properties in context.
 
 ---
 
-## 2. Normalization Summary (1NF → 2NF → 3NF → BCNF)
+## 02 · Normalization Summary (1NF → 2NF → 3NF → BCNF)
 
 Detailed functional dependencies and intermediate tables are provided in [`Normalization.md`](./Normalization.md) (and [`Normalization.txt`](./Normalization.txt)).
 
@@ -31,7 +43,7 @@ Detailed functional dependencies and intermediate tables are provided in [`Norma
 
 ---
 
-## 3. SQL Transaction Management (`Unit-4.sql`)
+## 03 · SQL Transaction Management (`Unit-4.sql`)
 
 Implemented in [`Unit-4.sql`](./Unit-4.sql) using `InnoDB`:
 1. **`START TRANSACTION` + `COMMIT`:** Inserts Customer `5 (Aditya Mishra)` and commits permanently.
@@ -43,7 +55,7 @@ Implemented in [`Unit-4.sql`](./Unit-4.sql) using `InnoDB`:
 
 ---
 
-## 4. ACID Properties Explained with the Purchase Transaction
+## 04 · ACID Properties Explained with the Purchase Transaction
 
 | Property | Meaning | How It Applies to the Online Shopping Purchase (`Order 1003` / `1004`) |
 |---|---|---|
@@ -54,6 +66,15 @@ Implemented in [`Unit-4.sql`](./Unit-4.sql) using `InnoDB`:
 
 ---
 
-## 5. Execution Output Screenshot
+## 05 · Execution Output Screenshot
 
-> *Pending MySQL 8.0 execution:* Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+<p><img src="../assets/status-pending.svg" alt="Pending" /></p>
+
+> [!IMPORTANT]
+> **Pending MySQL 8.0 Execution:** Genuine `Output_Screenshot.png` will be captured and added to this folder once MySQL client authentication is configured.
+
+---
+
+<div align="center">
+  <a href="../Unit-3/Documentation.md">&larr; Previous: Unit 03</a> &nbsp;&bull;&nbsp; <a href="../README.md">Repository Home</a> &nbsp;&bull;&nbsp; <a href="../Unit-5/Documentation.md">Next: Unit 05 &rarr;</a>
+</div>
