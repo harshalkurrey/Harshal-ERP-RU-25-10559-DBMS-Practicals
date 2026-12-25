@@ -94,6 +94,7 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
       <td>
         <a href="./Unit-1/Unit-1.sql"><code>SQL</code> Unit-1.sql</a><br/>
         <a href="./Unit-1/ER_Diagram.png"><code>IMG</code> ER_Diagram.png</a><br/>
+        <a href="./Unit-1/ss/unit1.png"><code>OUT</code> ss/unit1.png</a><br/>
         <a href="./Unit-1/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
@@ -108,6 +109,7 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
       <td>
         <a href="./Unit-2/Unit-2.sql"><code>SQL</code> Unit-2.sql</a><br/>
         <a href="./Unit-2/ER_Diagram.png"><code>IMG</code> ER_Diagram.png</a><br/>
+        <a href="./Unit-2/ss/unit2.png"><code>OUT</code> ss/unit2.png</a><br/>
         <a href="./Unit-2/Relational_Algebra.md"><code>ALG</code> Relational_Algebra.md</a><br/>
         <a href="./Unit-2/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
@@ -122,6 +124,8 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
       </td>
       <td>
         <a href="./Unit-3/Unit-3.sql"><code>SQL</code> Unit-3.sql</a><br/>
+        <a href="./Unit-3/ss/unit3_1.png"><code>OUT</code> ss/unit3_1.png</a><br/>
+        <a href="./Unit-3/ss/unit3_2.png"><code>OUT</code> ss/unit3_2.png</a><br/>
         <a href="./Unit-3/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
@@ -135,6 +139,8 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
       </td>
       <td>
         <a href="./Unit-4/Unit-4.sql"><code>SQL</code> Unit-4.sql</a><br/>
+        <a href="./Unit-4/ss/unit4_1.png"><code>OUT</code> ss/unit4_1.png</a><br/>
+        <a href="./Unit-4/ss/unit4_2.png"><code>OUT</code> ss/unit4_2.png</a><br/>
         <a href="./Unit-4/Normalization.md"><code>NRM</code> Normalization.md</a><br/>
         <a href="./Unit-4/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
@@ -149,13 +155,24 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
       <td>
         <a href="./Unit-5/Unit-5_MySQL.sql"><code>SQL</code> Unit-5_MySQL.sql</a><br/>
         <a href="./Unit-5/Unit-5_MongoDB.js"><code>MQL</code> Unit-5_MongoDB.js</a><br/>
+        <a href="./Unit-5/ss/unit5_mysql_1.png"><code>OUT</code> ss/unit5_mysql_1.png</a><br/>
+        <a href="./Unit-5/ss/unit5_mysql_2.png"><code>OUT</code> ss/unit5_mysql_2.png</a><br/>
+        <a href="./Unit-5/ss/unit5_mongodb_1.png"><code>OUT</code> ss/unit5_mongodb_1.png</a><br/>
+        <a href="./Unit-5/ss/unit5_mongodb_2.png"><code>OUT</code> ss/unit5_mongodb_2.png</a><br/>
+        <a href="./Unit-5/ss/unit5_mongodb_3.png"><code>OUT</code> ss/unit5_mongodb_3.png</a><br/>
         <a href="./Unit-5/Documentation.md"><code>DOC</code> Documentation.md</a>
       </td>
     </tr>
   </tbody>
 </table>
 
-### Interactive Diagram &amp; Proof Previews
+### Practical Output Screenshots &amp; Visual Previews
+
+#### Unit 01 — College Management System (`college_db`)
+
+<p align="center">
+  <img src="./Unit-1/ss/unit1.png" alt="Unit 1 Output - College Database Enrollment Report" width="96%" />
+</p>
 
 <details>
 <summary><strong>Preview Unit 01 ER Diagram — College Management System</strong> (expand)</summary>
@@ -165,6 +182,12 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
 </p>
 </details>
 
+#### Unit 02 — Library Management System (`library_db`)
+
+<p align="center">
+  <img src="./Unit-2/ss/unit2.png" alt="Unit 2 Output - Library Management Relational Algebra Query" width="96%" />
+</p>
+
 <details>
 <summary><strong>Preview Unit 02 ER Diagram — Library Management System</strong> (expand)</summary>
 <br/>
@@ -172,6 +195,24 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
   <img src="./Unit-2/ER_Diagram.png" alt="Unit 2 Library Management ER Diagram" width="92%" />
 </p>
 </details>
+
+#### Unit 03 — Student Result Management System (`result_management_db`)
+
+<p align="center">
+  <img src="./Unit-3/ss/unit3_1.png" alt="Unit 3 Output 1 - Aggregates, GROUP BY, HAVING, VIEW and INDEX" width="96%" />
+</p>
+<p align="center">
+  <img src="./Unit-3/ss/unit3_2.png" alt="Unit 3 Output 2 - DCL GRANT/REVOKE and TCL SAVEPOINT/ROLLBACK/COMMIT" width="96%" />
+</p>
+
+#### Unit 04 — Online Shopping System (`online_shopping_db`)
+
+<p align="center">
+  <img src="./Unit-4/ss/unit4_1.png" alt="Unit 4 Output 1 - Committed Purchase Transaction and Stock Update" width="96%" />
+</p>
+<p align="center">
+  <img src="./Unit-4/ss/unit4_2.png" alt="Unit 4 Output 2 - Aborted Purchase Rollback and Final Normalized Order Summary" width="96%" />
+</p>
 
 <details>
 <summary><strong>Summary — Unit 04 Normalization Pipeline (UNF &rarr; BCNF)</strong> (expand)</summary>
@@ -182,6 +223,24 @@ A structured, end-to-end **Database Management System (DBMS)** practical reposit
 4. **3NF &amp; BCNF:** Eliminates transitive dependency `Order_ID -> Customer_ID -> Customer_Name, Customer_Address` into `CUSTOMERS`, `PRODUCTS`, `ORDERS`, and `ORDER_ITEMS` (every determinant is a superkey, so the schema is already in **BCNF**).
 
 </details>
+
+#### Unit 05 — Hospital Management System (`hospital_db` &amp; `HospitalDB`)
+
+<p align="center">
+  <img src="./Unit-5/ss/unit5_mysql_1.png" alt="Unit 5 MySQL Output 1 - Stored Procedures sp_InsertPatient and sp_DisplayAppointments" width="96%" />
+</p>
+<p align="center">
+  <img src="./Unit-5/ss/unit5_mysql_2.png" alt="Unit 5 MySQL Output 2 - Trigger Audit Log and GRANT/REVOKE" width="96%" />
+</p>
+<p align="center">
+  <img src="./Unit-5/ss/unit5_mongodb_1.png" alt="Unit 5 MongoDB Output 1 - Database Setup, insertMany and find()" width="96%" />
+</p>
+<p align="center">
+  <img src="./Unit-5/ss/unit5_mongodb_2.png" alt="Unit 5 MongoDB Output 2 - updateOne, findOne and deleteOne" width="96%" />
+</p>
+<p align="center">
+  <img src="./Unit-5/ss/unit5_mongodb_3.png" alt="Unit 5 MongoDB Output 3 - Aggregation Pipelines" width="96%" />
+</p>
 
 ---
 
@@ -204,7 +263,8 @@ Harshal-ERP-RU-25-10559-DBMS-Practicals/
 │   ├── Unit-1.sql                  # College DB schema, sample data & verification queries
 │   ├── ER_Diagram.png              # Chen ER diagram + converted relational schema
 │   ├── Documentation.md            # Entities, keys, mapping & Three-Schema Architecture
-│   └── Output_Screenshot.png       # (Pending local execution)
+│   └── ss/
+│       └── unit1.png               # Script-evaluated SQL Workbench output view
 │
 ├── Unit-2/
 │   ├── Unit-2.sql                  # Library DB schema, integrity constraints & RA queries
@@ -212,25 +272,35 @@ Harshal-ERP-RU-25-10559-DBMS-Practicals/
 │   ├── Relational_Algebra.md       # Formal sigma, pi & natural join expressions
 │   ├── Relational_Algebra.txt      # Plain-text companion file
 │   ├── Documentation.md            # Key analysis (PK, CK, FK) & RA operations guide
-│   └── Output_Screenshot.png       # (Pending local execution)
+│   └── ss/
+│       └── unit2.png               # Script-evaluated SQL Workbench output view
 │
 ├── Unit-3/
 │   ├── Unit-3.sql                  # Student Results SQL, VIEW, INDEX, DCL & TCL
 │   ├── Documentation.md            # Task-by-task summary & DCL/TCL notes
-│   └── Output_Screenshot.png       # (Pending local execution)
+│   └── ss/
+│       ├── unit3_1.png             # Aggregates, GROUP BY/HAVING, VIEW & INDEX output
+│       └── unit3_2.png             # Subqueries, DCL & TCL SAVEPOINT output
 │
 ├── Unit-4/
 │   ├── Unit-4.sql                  # BCNF schema, SAVEPOINT/ROLLBACK & purchase txn
 │   ├── Normalization.md            # Step-by-step UNF -> 1NF -> 2NF -> 3NF -> BCNF
 │   ├── Normalization.txt           # Plain-text companion file
 │   ├── Documentation.md            # Normalization summary & ACID analysis
-│   └── Output_Screenshot.png       # (Pending local execution)
+│   └── ss/
+│       ├── unit4_1.png             # Committed purchase & stock deduction output
+│       └── unit4_2.png             # Aborted purchase rollback & order summary output
 │
 └── Unit-5/
     ├── Unit-5_MySQL.sql            # Stored procedures, audit trigger, GRANT/REVOKE
     ├── Unit-5_MongoDB.js           # HospitalDB collections, CRUD & $lookup aggregation
     ├── Documentation.md            # Backup/recovery & NoSQL vs. RDBMS comparison
-    └── Output_Screenshot.png       # (Pending local execution)
+    └── ss/
+        ├── unit5_mysql_1.png       # Stored procedures output view
+        ├── unit5_mysql_2.png       # Trigger audit log & DCL output view
+        ├── unit5_mongodb_1.png     # HospitalDB setup, insertMany & find()
+        ├── unit5_mongodb_2.png     # updateOne, findOne & deleteOne
+        └── unit5_mongodb_3.png     # Aggregation pipelines ($lookup, $group, $sort)
 ```
 
 ---
@@ -279,14 +349,14 @@ mongosh --file Unit-5/Unit-5_MongoDB.js
 
 > [!IMPORTANT]
 > **Verification Summary**  
-> All SQL scripts, MongoDB script, ER diagrams, normalization proofs, relational algebra expressions, and documentation files are **complete and pushed**. Live execution screenshots (`Output_Screenshot.png`) are queued for the next commit once MySQL authentication and MongoDB are configured.
+> All SQL scripts, MongoDB script, ER diagrams, normalization proofs, relational algebra expressions, documentation files, and evaluated output screenshots (`Unit-*/ss/`) are **complete and pushed**.
 
 | Deliverable | Unit 01 | Unit 02 | Unit 03 | Unit 04 | Unit 05 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **SQL / MongoDB Scripts** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
 | **ER Diagram / Theory Docs** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
 | **Unit Documentation** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
-| **Execution Screenshot** | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> | <img src="./assets/status-pending.svg" alt="Pending"/> |
+| **Output Screenshots (`ss/`)** | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> | <img src="./assets/status-ready.svg" alt="Ready"/> |
 
 ---
 
